@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Staff Portal | The Artisan Oven</title>
+  <meta name="description" content="Secure admin and staff portal for The Artisan Oven bakery management system.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/auth.css">
+  <link rel="stylesheet" href="../css/auth-premium.css">
+  <link rel="stylesheet" href="../css/admin-login.css">
+</head>
+<body class="admin-login-body">
+  <div class="admin-login-shell">
+    <div class="admin-login__bg" aria-hidden="true">
+      <div class="admin-login__bg-pattern"></div>
+    </div>
+    <div class="admin-login__container">
+      <div class="admin-login__card glass-panel">
+        <div class="admin-login__header">
+          <a class="brand" href="../index.html">
+            <span class="brand__mark brand__mark--dark">AO</span>
+            <span>The Artisan Oven</span>
+          </a>
+          <div class="admin-login__badge mt-6">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <span>Staff & Admin Portal</span>
+          </div>
+          <h1 class="mt-4">Bakery Management</h1>
+          <p class="mt-2 text-muted">Authorized personnel only. Sign in to access the operations dashboard.</p>
+        </div>
+        <form class="form mt-8" id="adminLoginForm">
+          <div class="field">
+            <label for="adminEmail">Staff email</label>
+            <div class="input-icon-wrap">
+              <svg class="input-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <input class="input input--icon" id="adminEmail" name="email" type="email" required placeholder="admin@artisanoven.test" autocomplete="email">
+            </div>
+          </div>
+          <div class="field">
+            <label for="adminPassword">Password</label>
+            <div class="input-icon-wrap">
+              <svg class="input-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+              <input class="input input--icon" id="adminPassword" name="password" type="password" required placeholder="Enter admin password" autocomplete="current-password">
+              <button type="button" class="toggle-password" data-toggle-password aria-label="Show password">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+              </button>
+            </div>
+          </div>
+          <button class="btn btn--admin btn--block" type="submit" id="adminSubmit">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h4a2 2 0 012 2v14a2 2 0 01-2 2h-4"/><polyline points="10 17 15 12 10 7"/><line x1="15" y1="12" x2="3" y2="12"/></svg>
+            <span class="btn__text">Access Dashboard</span>
+            <span class="btn__loader hidden">
+              <svg class="spinner" width="20" height="20" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="31" stroke-linecap="round"/></svg>
+            </span>
+          </button>
+          <div class="admin-login__error hidden" id="adminError">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
+            <span id="adminErrorText"></span>
+          </div>
+        </form>
+        <div class="admin-login__footer mt-8">
+          <p class="text-xs text-muted">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+            Secured connection · Session monitored
+          </p>
+          <a href="customer-login.html" class="auth-link text-sm mt-3">← Back to customer login</a>
+        </div>
+      </div>
+      <div class="admin-login__info">
+        <div class="admin-login__info-card">
+          <h3>Test Credentials</h3>
+          <div class="credential-row">
+            <span class="credential-label">Admin</span>
+            <code>admin@artisanoven.test</code>
+          </div>
+          <div class="credential-row">
+            <span class="credential-label">Delivery</span>
+            <code>delivery@artisanoven.test</code>
+          </div>
+          <div class="credential-row">
+            <span class="credential-label">Password</span>
+            <code>password</code>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="toast-region" id="toastRegion"></div>
+  <script type="module" src="../js/pages/adminAuth.js"></script>
+</body>
+</html>

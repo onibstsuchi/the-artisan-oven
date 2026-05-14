@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Profile | The Artisan Oven</title>
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/animations.css">
+</head>
+<body>
+  <div id="app">
+    <header id="customer-header"></header>
+    <main class="page-content section">
+      <div class="container container--sm">
+        <div class="section-header">
+          <span class="section-header__label">Account settings</span>
+          <h1>My Profile</h1>
+          <p class="section-header__subtitle">Manage your name, email, and contact information.</p>
+        </div>
+        <form class="form glass-panel" id="profileForm">
+          <div class="form-row">
+            <label class="label" for="profileName">Full name</label>
+            <input class="input" id="profileName" name="name" required minlength="2">
+          </div>
+          <div class="form-row">
+            <label class="label" for="profileEmail">Email address</label>
+            <input class="input" id="profileEmail" name="email" type="email" required>
+          </div>
+          <div class="form-row">
+            <label class="label" for="profilePhone">Phone number</label>
+            <input class="input" id="profilePhone" name="phone" type="tel" placeholder="+63 9XX XXX XXXX">
+          </div>
+          <div class="form-row">
+            <label class="label" for="profileAddress">Delivery address</label>
+            <textarea class="textarea" id="profileAddress" name="address" placeholder="Street, Barangay, City, Province" rows="3"></textarea>
+          </div>
+          <div class="form-row">
+            <label class="label">Account type</label>
+            <p class="text-muted" id="profileRole">—</p>
+          </div>
+          <div class="form-row">
+            <label class="label">Member since</label>
+            <p class="text-muted" id="profileSince">—</p>
+          </div>
+          <div class="form-row">
+            <button class="btn btn--primary" type="submit" id="profileSaveBtn">Save Changes</button>
+          </div>
+          <p class="text-success mt-4" id="profileStatus" aria-live="polite"></p>
+        </form>
+      </div>
+    </main>
+    <div class="toast-region" id="toastRegion"></div>
+  </div>
+  <script type="module" src="../js/pages/profile.js"></script>
+</body>
+</html>

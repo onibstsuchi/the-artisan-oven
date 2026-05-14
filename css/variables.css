@@ -1,0 +1,216 @@
+/* ═══════════════════════════════════════════════════════════════
+   THE ARTISAN OVEN — Design Token System
+   Premium Bakery Ecommerce Design Tokens
+   ═══════════════════════════════════════════════════════════════ */
+
+:root {
+  /* ── Brand Colors ── */
+  --color-cream:        #FFF8F0;
+  --color-cream-light:  #FFFCF7;
+  --color-cream-dark:   #F5EDE0;
+  --color-caramel:      #C4842D;
+  --color-caramel-light:#D4A054;
+  --color-caramel-dark: #A06B1F;
+  --color-chocolate:    #3E2723;
+  --color-chocolate-light: #5D4037;
+  --color-espresso:     #1A0E0A;
+  --color-cinnamon:     #D4956A;
+  --color-vanilla:      #F5E6CC;
+  --color-honey:        #E8A317;
+  --color-honey-light:  #F0C050;
+  --color-rose:         #E8B4B8;
+  --color-sage:         #A8C5A0;
+  --color-lavender:     #C4B5D4;
+  --color-berry:        #9B2335;
+  --color-mint:         #B8D8C8;
+
+  /* ── Neutral Scale ── */
+  --neutral-50:   #FAFAF8;
+  --neutral-100:  #F5F3EF;
+  --neutral-200:  #E8E4DC;
+  --neutral-300:  #D4CFC4;
+  --neutral-400:  #B0A898;
+  --neutral-500:  #8A8070;
+  --neutral-600:  #6B6354;
+  --neutral-700:  #4A4338;
+  --neutral-800:  #2E2820;
+  --neutral-900:  #1A1510;
+
+  /* ── Semantic Colors ── */
+  --color-success:    #5B8C5A;
+  --color-success-bg: #EDF5ED;
+  --color-warning:    #D4956A;
+  --color-warning-bg: #FFF3E8;
+  --color-danger:     #C0392B;
+  --color-danger-bg:  #FDE8E6;
+  --color-info:       #5B8FA8;
+  --color-info-bg:    #E8F4F8;
+
+  /* ── Primary Palette Aliases ── */
+  --color-primary:         var(--color-caramel);
+  --color-primary-light:   var(--color-caramel-light);
+  --color-primary-dark:    var(--color-caramel-dark);
+  --color-secondary:       var(--color-chocolate);
+  --color-secondary-light: var(--color-chocolate-light);
+  --color-accent:          var(--color-honey);
+  --color-accent-light:    var(--color-honey-light);
+
+  /* ── Background Colors ── */
+  --bg-primary:    var(--color-cream);
+  --bg-secondary:  var(--color-cream-dark);
+  --bg-tertiary:   var(--color-vanilla);
+  --bg-card:       #FFFFFF;
+  --bg-overlay:    rgba(26, 14, 10, 0.6);
+  --bg-glass:      rgba(255, 255, 255, 0.72);
+  --bg-glass-border: rgba(255, 255, 255, 0.3);
+
+  /* ── Text Colors ── */
+  --text-primary:   var(--neutral-900);
+  --text-secondary: var(--neutral-600);
+  --text-tertiary:  var(--neutral-500);
+  --text-inverse:   var(--color-cream);
+  --text-link:      var(--color-caramel-dark);
+  --text-link-hover:var(--color-caramel);
+
+  /* ── Typography ── */
+  --font-heading: 'Playfair Display', 'Georgia', serif;
+  --font-body:    'Inter', 'Segoe UI', sans-serif;
+  --font-accent:  'Cormorant Garamond', 'Georgia', serif;
+  --font-mono:    'JetBrains Mono', 'Fira Code', monospace;
+
+  --text-xs:   0.75rem;    /* 12px */
+  --text-sm:   0.875rem;   /* 14px */
+  --text-base: 1rem;       /* 16px */
+  --text-md:   1.125rem;   /* 18px */
+  --text-lg:   1.25rem;    /* 20px */
+  --text-xl:   1.5rem;     /* 24px */
+  --text-2xl:  1.875rem;   /* 30px */
+  --text-3xl:  2.25rem;    /* 36px */
+  --text-4xl:  3rem;       /* 48px */
+  --text-5xl:  3.75rem;    /* 60px */
+  --text-6xl:  4.5rem;     /* 72px */
+
+  --font-light:    300;
+  --font-regular:  400;
+  --font-medium:   500;
+  --font-semibold: 600;
+  --font-bold:     700;
+
+  --leading-tight:  1.2;
+  --leading-snug:   1.35;
+  --leading-normal: 1.6;
+  --leading-relaxed:1.75;
+
+  --tracking-tight:  -0.02em;
+  --tracking-normal:  0;
+  --tracking-wide:    0.02em;
+  --tracking-wider:   0.05em;
+  --tracking-widest:  0.1em;
+
+  /* ── Spacing ── */
+  --space-1:  0.25rem;   /* 4px */
+  --space-2:  0.5rem;    /* 8px */
+  --space-3:  0.75rem;   /* 12px */
+  --space-4:  1rem;      /* 16px */
+  --space-5:  1.25rem;   /* 20px */
+  --space-6:  1.5rem;    /* 24px */
+  --space-8:  2rem;      /* 32px */
+  --space-10: 2.5rem;    /* 40px */
+  --space-12: 3rem;      /* 48px */
+  --space-16: 4rem;      /* 64px */
+  --space-20: 5rem;      /* 80px */
+  --space-24: 6rem;      /* 96px */
+  --space-32: 8rem;      /* 128px */
+
+  /* ── Border Radius ── */
+  --radius-sm:   0.375rem;  /* 6px */
+  --radius-md:   0.625rem;  /* 10px */
+  --radius-lg:   0.875rem;  /* 14px */
+  --radius-xl:   1.25rem;   /* 20px */
+  --radius-2xl:  1.5rem;    /* 24px */
+  --radius-3xl:  2rem;      /* 32px */
+  --radius-full: 9999px;
+
+  /* ── Shadows ── */
+  --shadow-xs:    0 1px 2px rgba(26, 14, 10, 0.04);
+  --shadow-sm:    0 2px 8px rgba(26, 14, 10, 0.06);
+  --shadow-md:    0 4px 16px rgba(26, 14, 10, 0.08);
+  --shadow-lg:    0 8px 32px rgba(26, 14, 10, 0.10);
+  --shadow-xl:    0 16px 48px rgba(26, 14, 10, 0.14);
+  --shadow-2xl:   0 24px 64px rgba(26, 14, 10, 0.18);
+  --shadow-inner: inset 0 2px 4px rgba(26, 14, 10, 0.06);
+  --shadow-glow:  0 0 24px rgba(196, 132, 45, 0.25);
+  --shadow-card:  0 2px 12px rgba(26, 14, 10, 0.06), 0 0 1px rgba(26, 14, 10, 0.08);
+  --shadow-card-hover: 0 8px 30px rgba(26, 14, 10, 0.12), 0 0 1px rgba(26, 14, 10, 0.10);
+  --shadow-float: 0 12px 40px rgba(26, 14, 10, 0.15);
+
+  /* ── Gradients ── */
+  --gradient-primary:  linear-gradient(135deg, var(--color-caramel) 0%, var(--color-honey) 100%);
+  --gradient-warm:     linear-gradient(135deg, #C4842D 0%, #D4956A 50%, #E8A317 100%);
+  --gradient-cream:    linear-gradient(180deg, var(--color-cream) 0%, var(--color-vanilla) 100%);
+  --gradient-dark:     linear-gradient(135deg, var(--color-espresso) 0%, var(--color-chocolate) 100%);
+  --gradient-hero:     linear-gradient(135deg, rgba(26, 14, 10, 0.7) 0%, rgba(62, 39, 35, 0.4) 100%);
+  --gradient-glass:    linear-gradient(135deg, rgba(255, 255, 255, 0.5) 0%, rgba(255, 255, 255, 0.2) 100%);
+  --gradient-rose:     linear-gradient(135deg, #E8B4B8 0%, #F5E6CC 100%);
+  --gradient-subtle:   linear-gradient(180deg, transparent 0%, rgba(245, 230, 204, 0.3) 100%);
+
+  /* ── Transitions ── */
+  --transition-fast:   150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base:   250ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow:   400ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-spring: 500ms cubic-bezier(0.34, 1.56, 0.64, 1);
+  --transition-smooth: 600ms cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* ── Z-Index ── */
+  --z-base:      1;
+  --z-dropdown:  100;
+  --z-sticky:    200;
+  --z-fixed:     300;
+  --z-modal-bg:  400;
+  --z-modal:     500;
+  --z-popover:   600;
+  --z-tooltip:   700;
+  --z-toast:     800;
+  --z-max:       9999;
+
+  /* ── Layout ── */
+  --container-sm:  640px;
+  --container-md:  768px;
+  --container-lg:  1024px;
+  --container-xl:  1280px;
+  --container-2xl: 1440px;
+  --sidebar-width: 280px;
+  --header-height: 72px;
+  --cart-width:    400px;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   DARK MODE TOKENS
+   ═══════════════════════════════════════════════════════════════ */
+[data-theme="dark"] {
+  --bg-primary:    #141110;
+  --bg-secondary:  #1E1A17;
+  --bg-tertiary:   #282320;
+  --bg-card:       #1E1A17;
+  --bg-overlay:    rgba(0, 0, 0, 0.7);
+  --bg-glass:      rgba(30, 26, 23, 0.8);
+  --bg-glass-border: rgba(255, 255, 255, 0.08);
+
+  --text-primary:   #F5EDE0;
+  --text-secondary: #B0A898;
+  --text-tertiary:  #8A8070;
+  --text-inverse:   var(--neutral-900);
+
+  --shadow-xs:    0 1px 2px rgba(0, 0, 0, 0.2);
+  --shadow-sm:    0 2px 8px rgba(0, 0, 0, 0.25);
+  --shadow-md:    0 4px 16px rgba(0, 0, 0, 0.3);
+  --shadow-lg:    0 8px 32px rgba(0, 0, 0, 0.35);
+  --shadow-xl:    0 16px 48px rgba(0, 0, 0, 0.4);
+  --shadow-card:  0 2px 12px rgba(0, 0, 0, 0.25), 0 0 1px rgba(255, 255, 255, 0.05);
+  --shadow-card-hover: 0 8px 30px rgba(0, 0, 0, 0.35), 0 0 1px rgba(255, 255, 255, 0.08);
+
+  --color-success-bg: rgba(91, 140, 90, 0.15);
+  --color-warning-bg: rgba(212, 149, 106, 0.15);
+  --color-danger-bg:  rgba(192, 57, 43, 0.15);
+  --color-info-bg:    rgba(91, 143, 168, 0.15);
+}

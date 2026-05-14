@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pastries | The Artisan Oven</title>
+  <link rel="stylesheet" href="../css/variables.css"><link rel="stylesheet" href="../css/base.css"><link rel="stylesheet" href="../css/components.css"><link rel="stylesheet" href="../css/animations.css">
+</head><body><div id="app">
+  <header id="customer-header"></header>
+  <main class="page-content section"><div class="container">
+    <div class="section-header"><span class="section-header__label">The pastry case</span><h1 class="section-header__title">Shop Artisan Pastries</h1><p class="section-header__subtitle">Filter the daily bake by mood, moment, and appetite.</p><a class="btn btn--ghost mt-4" href="products.html">All Pastries</a></div>
+    <div class="glass-panel mb-8"><div class="form-row"><input class="input" id="searchInput" placeholder="Search pastry, flavor, ingredient"><select class="select" id="categoryFilter"><option value="">All categories</option><option value="buns">Buns</option><option value="tarts">Tarts</option><option value="cakes">Cakes</option><option value="boxes">Boxes</option></select><select class="select" id="sortSelect"><option value="title">Alphabetical</option><option value="price-asc">Price low to high</option><option value="price-desc">Price high to low</option><option value="rating">Top rated</option></select></div></div>
+    <div class="product-grid" id="productsGrid"></div><div class="pagination"><button class="page-btn is-active">1</button><button class="page-btn">2</button></div>
+  </div></main><aside class="cart-sidebar" id="cartSidebar"></aside><div class="toast-region" id="toastRegion"></div></div><script type="module" src="../js/pages/products.js"></script></body></html>

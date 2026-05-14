@@ -1,0 +1,184 @@
+/* ═══════════════════════════════════════════════════════════════
+   THE ARTISAN OVEN — Premium Auth Styles
+   Enhanced auth pages for customer & admin login
+   ═══════════════════════════════════════════════════════════════ */
+
+/* ── Auth Card ── */
+.auth-card {
+  max-width: 440px;
+}
+
+.auth-card__header h1 {
+  font-size: var(--text-2xl);
+  margin-top: var(--space-2);
+}
+
+/* ── Input Icons ── */
+.input-icon-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-icon {
+  position: absolute;
+  left: var(--space-4);
+  color: var(--neutral-400);
+  pointer-events: none;
+  z-index: 1;
+  transition: color var(--transition-fast);
+}
+
+.input--icon {
+  padding-left: calc(var(--space-4) + 24px);
+}
+
+.input-icon-wrap:focus-within .input-icon {
+  color: var(--color-caramel);
+}
+
+/* ── Toggle Password ── */
+.toggle-password {
+  position: absolute;
+  right: var(--space-3);
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border-radius: var(--radius-full);
+  color: var(--neutral-400);
+  cursor: pointer;
+  transition: color var(--transition-fast), background var(--transition-fast);
+}
+
+.toggle-password:hover {
+  color: var(--color-caramel);
+  background: rgba(196, 132, 45, 0.08);
+}
+
+/* ── Checkbox ── */
+.checkbox-label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+  cursor: pointer;
+}
+
+.checkbox-label input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--color-caramel);
+}
+
+/* ── Field Row ── */
+.field-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ── Auth Link ── */
+.auth-link {
+  color: var(--color-caramel-dark);
+  font-size: var(--text-sm);
+  font-weight: var(--font-medium);
+  transition: color var(--transition-fast);
+}
+
+.auth-link:hover {
+  color: var(--color-caramel);
+  text-decoration: underline;
+}
+
+/* ── Auth Divider ── */
+.auth-divider {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.auth-divider::before,
+.auth-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: rgba(196, 132, 45, 0.15);
+}
+
+.auth-divider span {
+  font-size: var(--text-sm);
+  color: var(--text-tertiary);
+  white-space: nowrap;
+}
+
+/* ── Auth Footer ── */
+.auth-footer-note {
+  font-size: var(--text-sm);
+  color: var(--text-tertiary);
+  text-align: center;
+}
+
+/* ── Visual Overlay ── */
+.auth-visual__overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  padding: var(--space-10);
+  background: linear-gradient(180deg, transparent 30%, rgba(26, 14, 10, 0.8) 100%);
+  z-index: 1;
+}
+
+.auth-visual__text h2 {
+  color: var(--color-cream);
+  font-size: var(--text-3xl);
+  line-height: var(--leading-tight);
+}
+
+.auth-visual__text p {
+  color: rgba(255, 248, 240, 0.75);
+  font-size: var(--text-md);
+  margin-top: var(--space-3);
+  max-width: 380px;
+}
+
+/* ── Password Strength ── */
+.password-strength {
+  display: flex;
+  gap: var(--space-1);
+  height: 4px;
+}
+
+.password-strength__bar {
+  flex: 1;
+  height: 100%;
+  border-radius: var(--radius-full);
+  background: var(--neutral-200);
+  transition: background var(--transition-fast);
+}
+
+.password-strength__bar.is-active { background: var(--color-danger); }
+.password-strength__bar.is-medium { background: var(--color-warning); }
+.password-strength__bar.is-strong { background: var(--color-success); }
+
+/* ── Button Loading ── */
+.btn__loader {
+  display: inline-flex;
+  align-items: center;
+}
+
+.spinner {
+  animation: spin 800ms linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.btn__text.loading { visibility: hidden; }
+
+/* ── Button Block ── */
+.btn--block {
+  width: 100%;
+}

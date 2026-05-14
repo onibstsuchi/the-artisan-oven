@@ -1,0 +1,30 @@
+.dashboard-shell {
+  min-height: 100vh;
+  padding-top: var(--header-height);
+  background: var(--gradient-cream);
+}
+
+.dashboard-layout {
+  display: grid;
+  grid-template-columns: var(--sidebar-width) 1fr;
+  gap: var(--space-8);
+}
+
+.dashboard-sidebar {
+  position: sticky;
+  top: calc(var(--header-height) + var(--space-6));
+  align-self: start;
+}
+
+.chart-panel {
+  min-height: 320px;
+}
+
+.inventory-alert {
+  border-left: 4px solid var(--color-danger);
+}
+
+@media (max-width: 1024px) {
+  .dashboard-layout { grid-template-columns: 1fr; }
+  .dashboard-sidebar { position: static; }
+}

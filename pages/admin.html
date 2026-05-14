@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin Dashboard | The Artisan Oven</title>
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body>
+  <div id="app">
+    <header id="admin-header"></header>
+
+    <main class="dashboard-shell section">
+      <div class="container">
+        <div class="dashboard-layout">
+          <aside class="dashboard-sidebar glass-panel">
+            <h2>Admin</h2>
+            <p class="mt-3">Revenue, products, customers, deliveries, and inventory controls.</p>
+          </aside>
+          <section>
+            <div class="section-header text-left">
+              <span class="section-header__label">Bakery control room</span>
+              <h1>Operations Dashboard</h1>
+            </div>
+            <div class="dashboard-grid" id="adminKpis"></div>
+            <div class="grid grid-2 gap-6 mt-8">
+              <div class="dashboard-card chart-panel">
+                <h2>Sales Analytics</h2>
+                <canvas id="salesChart" height="220"></canvas>
+              </div>
+              <form class="dashboard-card form" id="productForm">
+                <h2>Product Management</h2>
+                <div class="form-row">
+                  <input class="input" name="title" placeholder="Pastry name" required>
+                  <input class="input" name="price" type="number" min="1" step="0.01" placeholder="Price" required>
+                </div>
+                <div class="form-row">
+                  <select class="select" name="category" required>
+                    <option value="buns">Buns</option>
+                    <option value="tarts">Tarts</option>
+                    <option value="cakes">Cakes</option>
+                    <option value="boxes">Boxes</option>
+                  </select>
+                  <input class="input" name="stock" type="number" min="0" placeholder="Stock" required>
+                </div>
+                <div class="admin-image-field">
+                  <input class="input" name="image" id="productImagePath" placeholder="assets/images/pastry-collection.png">
+                  <div class="admin-image-preview" id="productImagePreview" aria-live="polite">
+                    <span>No image selected</span>
+                  </div>
+                  <div class="flex flex-wrap gap-3">
+                    <label class="btn btn--ghost btn--sm" for="productImageUpload">Upload Image</label>
+                    <button class="btn btn--ghost btn--sm" type="button" id="removeProductImage">Remove Image</button>
+                  </div>
+                  <input class="sr-only" id="productImageUpload" type="file" accept=".png,.jpg,.jpeg,.webp,image/png,image/jpeg,image/webp">
+                </div>
+                <textarea class="textarea" name="description" placeholder="Description" required></textarea>
+                <button class="btn btn--primary">Save Product</button>
+              </form>
+            </div>
+            <div class="table-wrap mt-8">
+              <table class="table">
+                <thead><tr><th>Pastry</th><th>Category</th><th>Stock</th><th>Price</th><th>Status</th></tr></thead>
+                <tbody id="adminTable"></tbody>
+              </table>
+            </div>
+            <div class="table-wrap mt-8">
+              <table class="table">
+                <thead><tr><th>Product</th><th>Category</th><th>Stock</th><th>Price</th><th>Action</th></tr></thead>
+                <tbody id="productManagementTable"></tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+    <div class="toast-region" id="toastRegion"></div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script type="module" src="../js/admin/dashboard.js"></script>
+  <script type="module">
+    import { bindProductManagement } from "../js/admin/products.js";
+    bindProductManagement();
+    const c = document.getElementById("salesChart");
+    if (window.Chart && c) {
+      new Chart(c, {
+        type: "line",
+        data: {
+          labels: ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          datasets: [{
+            label: "Revenue",
+            data: [4200, 5100, 4800, 6200, 7600, 9200, 8800],
+            borderColor: "#C4842D",
+            backgroundColor: "rgba(196,132,45,.16)",
+            fill: true,
+            tension: .35
+          }]
+        },
+        options: { plugins: { legend: { display: false } }, scales: { y: { beginAtZero: true } } }
+      });
+    }
+  </script>
+</body>
+</html>
